@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-01",
+  "weekday": "terça-feira",
+  "draft": true,
+  "generated_at": "2026-11-30T00:52:28.773025-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/AfhIw1hoOeBzEldzGssE9BEI7Ic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/lwYgxJS9OcsAWUnX0ymQ/54075991548-7feeea8a25-k.jpg\" /><br />     Convidado: Thomas Traumann, comentarista da Glo",
+          "source": "G1 Política",
+          "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
+          "published_at": "2026-11-30T00:30:01-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "De fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/S4dNqmfMy-VGhhFbPe5EcbDHuUQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/u/3ja7BUQrKLJGTvzs6ryQ/globo-canal-4-20260505-2000-frame-150493.jpeg\" /><br />     A primeira versão do relatório",
+          "source": "G1 Política",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
+          "published_at": "2026-11-30T00:00:01-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Terremoto de magnitude 7,5 atinge região próxima ao Alasca e gera alerta de tsunami",
+          "summary": "Um terremoto de magnitude 7,5 atingiu uma região próxima ao Alasca, nos Estados Unidos, neste domingo (29), e levou à emissão de um alerta de tsunami, segundo o Sistema de Alerta de Tsunami dos Estados Unidos.\nDe acordo com o Serviço Geológico dos Estados Unid",
+          "source": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/terremoto-alasca.ghtml",
+          "published_at": "2026-11-30T00:33:10-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
