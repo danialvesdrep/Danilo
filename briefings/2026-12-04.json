@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-04",
+  "weekday": "sexta-feira",
+  "draft": true,
+  "generated_at": "2026-12-03T18:55:12.751637-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Lula prepara convite para Kassab no Ministério das Cidades, e PSD terá dois cargos no primeiro escalão",
+          "summary": "O presidente <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\" rel=\"\" target=\"\">Luiz Inácio Lula da Silva (PT)</a> prepara um convite formal para o presidente do PSD, <a href=\"https://www1.folha.uol.com.br/folha-topicos/gilberto-kassab/\">Gilberto Kas",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-prepara-convite-para-kassab-no-ministerio-das-cidades-e-psd-tera-dois-cargos-no-primeiro-escalao.shtml",
+          "published_at": "2026-12-03T17:27:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Vereadores acionam Ministério Público contra bonde de R$ 2,8 bi de Nunes sem nova licitação",
+          "summary": "Os vereadores paulistanos Nabil Bonduki (PT) e Renata Falzoni (PSB) levaram ao Ministério Público Estadual uma notícia de fato contra o <a href=\"https://www1.folha.uol.com.br/cotidiano/2026/11/bonde-no-centro-de-sao-paulo-tera-custo-de-r-28-bilhoes-e-primeiro-",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/vereadores-acionam-ministerio-publico-contra-bonde-de-r-28-bi-de-nunes-sem-nova-licitacao.shtml",
+          "published_at": "2026-12-03T16:30:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Empresa de esposa de Ney Bello, juiz cotado para o STF, recebeu R$ 11,7 milhões do Master",
+          "summary": "A empresa de Gabriela Gaspar Bello, esposa do juiz federal Ney Bello, recebeu R$ 11,7 milhões do <a href=\"https://www1.folha.uol.com.br/folha-topicos/banco-master/\">Banco Master</a>. O magistrado do TRF-1 (Tribunal Regional Federal da 1ª Região) está entre os ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/esposa-de-ney-bello-juiz-cotado-para-o-stf-recebeu-r-117-milhoes-do-master.shtml",
+          "published_at": "2026-12-03T16:13:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Fachin tenta evitar interferência de Andrei e diz que relatórios devem ser feitos por equipe técnica da PF",
+          "summary": "A decisão do presidente do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal), <a href=\"https://www1.folha.uol.com.br/folha-topicos/edson-fachin/\">Edson Fachin</a>, de determinar à Polícia Federal a <a href=\"https://w",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-novos-relatorios-devem-ser-feitos-por-equipe-tecnica-da-pf.shtml",
+          "published_at": "2026-12-03T16:03:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Sob pressão para reforma do Judiciário, Senado articula criação de Conselho Nacional da Defensoria Pública",
+          "summary": "Enquanto há uma pressão para que o <a href=\"https://www1.folha.uol.com.br/folha-topicos/congresso-nacional/\">Congresso Nacional</a> implemente <a href=\"https://www1.folha.uol.com.br/poder/2026/11/governo-quer-idade-minima-e-freio-a-conflito-de-interesse-em-ref",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sob-pressao-para-reforma-do-judiciario-senado-articula-criacao-de-conselho-nacional-da-defensoria-publica.shtml",
+          "published_at": "2026-12-03T16:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula perde a paciência com pressões para indicar ministro e deixa STF capenga até 2027; veja vídeo",
+          "summary": "A novela da indicação de um ministro para o Supremo, que parecia se encaminhar para um desfecho, acabou ficando para o ano que vem.\n<a href=\"https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-perde-a",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-perde-a-paciencia-com-pressoes-para-indicar-ministro-e-deixa-stf-capenga-ate-2027-veja-video.shtml",
+          "published_at": "2026-12-03T15:20:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
