@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "weekday": "domingo",
+  "draft": true,
+  "generated_at": "2026-12-05T01:00:12.103985-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Lula 4: veja quais são os nomes confirmados e cotados para próximo mandato",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/VUmHauUJFc-jOG8IQ-dP2Mj9kdA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/K/W6wnHFQ9ugpMGEkj1ITw/2026-11-11t150331z-1848656573-rc2gioa8v2h7-rtrmadp-3-brazil-economy-tax.jpg\" /><br />     ",
+          "source": "G1 Política",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml",
+          "published_at": "2026-12-05T00:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Qual será o papel do Ministério da Justiça sem as polícias? Ex-ministros e especialistas avaliam",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/5s5Zp2eKNAkNTJfhL9K-72gn8sc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/T/3CRgSYTqGAUEQhdUPvGg/montagem-horizontal-1280x720px-3-.jpg\" /><br />     Torquato Jardim, Sergio Moro e Tarso G",
+          "source": "G1 Política",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/05/ministerio-justica-seguranca-publica-ministros.ghtml",
+          "published_at": "2026-12-05T00:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "EUA fazem neste sábado a 1ª execução militar por fuzilamento desde a Segunda Guerra",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/J2ktclpF_zxoqE54YSrvskewi94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/ZpbSHNSAA4K1B46X2eCg/2431ba60-c171-11f1-a64c-550be9e3c66b.jpg-1-.jpg\" /><br />     Imagem de Hasan divulgada pe",
+          "source": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/05/eua-fazem-neste-sabado-a-1a-execucao-militar-por-fuzilamento-desde-a-segunda-guerra.ghtml",
+          "published_at": "2026-12-05T00:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
