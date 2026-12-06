@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "weekday": "segunda-feira",
+  "draft": true,
+  "generated_at": "2026-12-06T00:38:31.408132-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Funcionário demitido sem justa causa vai sacar o FGTS e descobre que o saque-aniversário liberou só a multa de 40%",
+          "summary": "<p><img alt=\"Quem está no saque-aniversário e é demitido sem justa causa só consegue sacar a multa de 40% do FGTS\" class=\"attachment-full size-full wp-post-image\" height=\"1620\" src=\"https://cdn.oantagonista.com/uploads/2026/12/trabalhador-de-costas-consultando",
+          "source": "O Antagonista",
+          "url": "https://oantagonista.com.br/ladooa/entretenimento/funcionario-demitido-sem-justa-causa-vai-sacar-o-fgts-e-descobre-que-o-saque-aniversario-liberou-so-a-multa-de-40/",
+          "published_at": "2026-12-06T00:13:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/GGIR-Q60cl3ItfvLZr0QqDdDc8g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/T/OULBaVQBGfVnnibD9DTA/foto-ricardo-stuckert-pr-discurso-de-trabuco-durante-1a-reuniao-plenaria-em-04052023.jpeg\"",
+          "source": "G1 Política",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
+          "published_at": "2026-12-06T00:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "O que se sabe sobre execução por fuzilamento de ex-major nos EUA",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/tTncKtRM4pnMKpHblmk5Zyb4JKQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/8/GuwTfaRU2PxvdKTABQQw/hora-1-limpo-20261009-0345-frame-200705.jpeg\" /><br />     EUA executam por fuzilamento ex",
+          "source": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/o-que-se-sabe-sobre-execucao-por-fuzilamento-de-ex-major-nos-eua.ghtml",
+          "published_at": "2026-12-06T00:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Mega-Sena 3095 pode pagar R$ 130 milhões neste domingo; g1 transmite ao vivo",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg\" /><br />     Como funciona a Mega-Sena?\nO concurso 3.095 da Mega-Sena pode paga",
+          "source": "G1 Economia",
+          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-pode-pagar-r-130-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
+          "published_at": "2026-12-06T00:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
