@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-09",
+  "weekday": "quarta-feira",
+  "draft": true,
+  "generated_at": "2026-12-08T04:58:46.253682-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Decisão do STF de limitar penduricalhos elevou salário de metade dos juízes federais",
+          "summary": "A decisão do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal) de<a href=\"https://www1.folha.uol.com.br/poder/2026/07/moraes-manda-presidentes-de-tribunais-explicarem-descumprimento-de-regra-do-stf-sobre-penduricalho",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-do-stf-de-limitar-penduricalhos-elevou-salario-de-metade-dos-juizes-federais.shtml",
+          "published_at": "2026-12-08T04:32:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Valdemar defende Nikolas e diz que ele é fiel a Bolsonaro em meio a atrito com filhos do ex-presidente",
+          "summary": "O presidente do <a href=\"https://www1.folha.uol.com.br/folha-topicos/pl/\">PL</a>, <a href=\"https://www1.folha.uol.com.br/folha-topicos/valdemar-costa-neto/\">Valdemar Costa Neto</a>, saiu em defesa de <a href=\"https://www1.folha.uol.com.br/folha-topicos/nikolas",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/valdemar-defende-nikolas-e-diz-que-ele-e-fiel-a-bolsonaro-em-meio-a-atrito-com-filhos-do-ex-presidente.shtml",
+          "published_at": "2026-12-08T00:20:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Sob 'efeito Trabuco', BC deve encerrar 2026 com Selic parada em 13,75% ao ano",
+          "summary": "Sob efeito da nomeação de <a href=\"https://www1.folha.uol.com.br/folha-topicos/luiz-carlos-trabuco/\">Luiz Carlos Trabuco</a> para o comando do <a href=\"https://www1.folha.uol.com.br/folha-topicos/ministerio-da-fazenda/\">Ministério da Fazenda</a> e do anúncio d",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sob-efeito-trabuco-bc-deve-encerrar-2026-com-selic-parada-em-1375-ao-ano.shtml",
+          "published_at": "2026-12-08T04:15:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Mercado imobiliário projeta perda de empregos e mais dificuldade para financiamento com medida do ajuste fiscal",
+          "summary": "O pacote fiscal do governo Lula (PT) prevê um decreto presidencial para cobrar <a href=\"https://www1.folha.uol.com.br/folha-topicos/iof/\">IOF</a> (Imposto sobre Operações Financeiras) sobre novas aplicações em títulos incentivados, hoje isentos de imposto de r",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mercado-imobiliario-projeta-perda-de-empregos-e-mais-dificuldade-para-financiamento-com-medida-do-ajuste-fiscal.shtml",
+          "published_at": "2026-12-08T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula sanciona, com 3 vetos, renegociação de dívidas rurais",
+          "summary": "Presidente vetou aplicação de regras dos fundos constitucionais a todas as renegociações e inclusão de dívidas negociadas por CCBs",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/lula-sanciona-com-3-vetos-renegociacao-de-dividas-rurais/",
+          "published_at": "2026-12-08T04:48:09-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Eduardo cobra saída de Nikolas do PL após críticas de Carlos",
+          "summary": "Ex-deputado também criticou Ana Campagnolo; Valdemar Costa Neto vai aos EUA para tentar conter divergências no partido",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-partidos-politicos/eduardo-cobra-saida-de-nikolas-do-pl-apos-criticas-de-carlos/",
+          "published_at": "2026-12-08T04:42:42-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
