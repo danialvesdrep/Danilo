@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-10",
+  "weekday": "quinta-feira",
+  "draft": true,
+  "generated_at": "2026-12-09T04:23:37.176461-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Cármen Lúcia prevê entregar proposta de código de ética em dezembro, mas discussão ficará para 2027",
+          "summary": "A discussão sobre a criação de um código de ética para os ministros do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal) deve ficar para 2027, apesar da expectativa de que a ministra <a href=\"https://www1.folha.uol.c",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carmen-lucia-preve-entregar-proposta-de-codigo-de-etica-em-dezembro-mas-discussao-ficara-para-2027.shtml",
+          "published_at": "2026-12-09T04:03:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Militares e indústria aprovam favorito de Lula para Defesa",
+          "summary": "A cúpula militar e integrantes da indústria do setor bélico do país aprovaram a <a href=\"https://www1.folha.uol.com.br/poder/2026/11/ministro-aliado-de-alckmin-ganha-forca-como-possivel-novo-chefe-da-defesa.shtml\" rel=\"\" target=\"\">provável escolha </a>de Márci",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/militares-e-industria-aprovam-favorito-de-lula-para-defesa.shtml",
+          "published_at": "2026-12-09T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Governo Lula negocia reforço em PEC para cortar despesas, e Congresso quer reduzir trava a 1,5%",
+          "summary": "O governo de Luiz Inácio <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> da Silva (PT) negocia com lideranças do <a href=\"https://www1.folha.uol.com.br/folha-topicos/congresso-nacional/\">Congresso Nacional</a> um reforço na PEC (proposta d",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-negocia-reforco-em-pec-para-cortar-despesas-e-congresso-quer-reduzir-trava-a-15.shtml",
+          "published_at": "2026-12-09T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Rede de supermercados Pague Menos contrata 250 pessoas e investe em tecnologia com fim da 6x1",
+          "summary": "Nascida em 1976, em Americana (a 126 km de São Paulo), a rede de supermercados Pague Menos implementou a escala 5x2 em suas 40 unidades por opção. Viu o número de faltas cair cerca de 20% e o engajamento de seus 8.400 funcionários aumentar. Agora, com a implem",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/rede-de-supermercados-pague-menos-contrata-250-pessoas-e-investe-em-tecnologia-com-fim-da-6x1.shtml",
+          "published_at": "2026-12-09T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Fed e Copom definem rumo da política monetária nos EUA e no Brasil nesta 'superquarta'",
+          "summary": "O <a href=\"https://www1.folha.uol.com.br/folha-topicos/fed/\">Fed</a> (Federal Reserve, banco central americano) e o <a href=\"https://www1.folha.uol.com.br/folha-topicos/copom/\">Copom</a> (Comitê de Política Monetária) do Banco Central definem nesta quarta-feir",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fed-e-copom-definem-rumo-da-politica-monetaria-nos-eua-e-no-brasil-nesta-superquarta.shtml",
+          "published_at": "2026-12-09T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Congresso e governo fecham acordo por corte de R$ 10,8 bi em emendas",
+          "summary": "Acerto entre cúpula do Legislativo e equipe econômica representa recuo em relação à proposta original, que era de reduzir repasses em R$ 17,2 bi",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-congresso/congresso-e-governo-fecham-acordo-por-corte-de-r-108-bi-em-emendas/",
+          "published_at": "2026-12-09T00:06:49-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
