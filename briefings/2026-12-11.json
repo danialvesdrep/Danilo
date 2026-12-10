@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-11",
+  "weekday": "sexta-feira",
+  "draft": true,
+  "generated_at": "2026-12-10T07:58:52.119046-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Servidor do STF é alvo de buscas em nova operação da PF sobre venda de decisões",
+          "summary": "A <a href=\"https://www1.folha.uol.com.br/folha-topicos/policia-federal/\">Polícia Federal</a> cumpre nove mandados de busca e apreensão em nova fase da operação Sisamnes, sobre vendas e vazamentos de decisões judiciais.\n<a href=\"https://redir.folha.com.br/redir",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-alvo-de-buscas-em-nova-operacao-da-pf-sobre-venda-de-decisoes.shtml",
+          "published_at": "2026-12-10T07:51:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Deputado do PT de MG deve comandar Secom no governo Lula 4",
+          "summary": "O deputado federal Reginaldo Lopes (PT-MG) virou o favorito para comandar a Secretaria de Comunicação Social da Presidência da República no quarto governo de Luiz Inácio <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> da Silva.\n<a href=\"ht",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputado-do-pt-de-mg-deve-comandar-secom-no-governo-lula-4.shtml",
+          "published_at": "2026-12-10T07:40:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Redução da maioridade penal é fetiche populista persistente",
+          "summary": "Pouco depois de o Fórum Brasileiro de Segurança Pública ter revelado um retrato preocupante do <a href=\"https://www1.folha.uol.com.br/cotidiano/2026/12/faccoes-criminosas-chegam-a-mais-da-metade-dos-municipios-da-amazonia-legal-pela-1a-vez.shtml\" rel=\"\" target",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/reducao-da-maioridade-penal-e-fetiche-populista-persistente.shtml",
+          "published_at": "2026-12-10T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula recebe diploma de eleito no TSE; entenda cerimônia e significado do ato",
+          "summary": "O presidente Lula (PT) e o vice Geraldo Alckmin (PSB) receberão na tarde desta quinta-feira (10) os diplomas de eleitos no pleito presidencial de 2026.\n<a href=\"https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/l",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-diploma-de-eleito-no-tse-entenda-cerimonia-e-significado-do-ato.shtml",
+          "published_at": "2026-12-10T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula será diplomado em evento com segurança reforçada, acompanhado de Janones e ministros do PT",
+          "summary": "O presidente reeleito Luiz Inácio <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> da Silva (PT) será diplomado nesta quinta-feira (10) no <a href=\"https://www1.folha.uol.com.br/folha-topicos/tse/\">TSE</a> (Tribunal Superior Eleitoral) em c",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sera-diplomado-em-evento-com-seguranca-reforcada-acompanhado-de-janones-e-ministros-do-pt.shtml",
+          "published_at": "2026-12-10T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Câmara dos EUA aprova projeto para proibir importação de carros chineses até 2042",
+          "summary": "A Câmara dos Representantes dos EUA (equivalente à Câmara dos Deputados no Brasil) aprovou por unanimidade, em votação simbólica nesta quarta-feira (9), um projeto de lei que proibirá <a href=\"https://www1.folha.uol.com.br/folha-topicos/carros/\">carros</a> chi",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-dos-eua-aprova-projeto-para-proibir-importacao-de-carros-chineses-ate-2042.shtml",
+          "published_at": "2026-12-10T07:49:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
