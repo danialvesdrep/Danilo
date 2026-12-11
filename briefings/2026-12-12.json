@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-12",
+  "weekday": "sábado",
+  "draft": true,
+  "generated_at": "2026-12-11T08:52:23.451130-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Centrão articula retirar limite a doações de empresas para campanhas eleitorais em PEC do ajuste",
+          "summary": "Partidos do centrão na <a href=\"https://www1.folha.uol.com.br/folha-topicos/camara-dos-deputados/\">Câmara dos Deputados</a> articulam a volta do financiamento privado para campanhas eleitorais sem um limite, eliminando a restrição às doações de empresas que fo",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/centrao-articula-retirar-limite-a-doacoes-de-empresas-para-campanhas-eleitorais-em-pec-do-ajuste.shtml",
+          "published_at": "2026-12-11T08:47:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Fachin marca data de julgamento sobre veto a delegados da PF em gabinetes do STF",
+          "summary": "O presidente do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal), <a href=\"https://www1.folha.uol.com.br/folha-topicos/edson-fachin/\">Edson Fachin</a>, marcou para a segunda-feira (14) uma sessão administrativa de j",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/fachin-marca-data-de-julgamento-sobre-veto-a-delegados-da-pf-em-gabinetes-do-stf.shtml",
+          "published_at": "2026-12-11T08:25:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Programa de qualificação do governo de SP chega a 25 mil beneficiados",
+          "summary": "Programa de qualificação profissional do governo de <a href=\"https://www1.folha.uol.com.br/folha-topicos/sao-paulo/\">São Paulo</a>, o Caminho da Capacitação termina 2026 com mais de 25 mil pessoas beneficiadas desde seu lançamento, no ano passado.\n<a href=\"htt",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/programa-de-qualificacao-do-governo-de-sp-chega-a-25-mil-beneficiados.shtml",
+          "published_at": "2026-12-11T07:50:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Tarcísio foi desaconselhado a nomear ex-secretário de Doria que defendeu isolamento na pandemia",
+          "summary": "Em busca de um secretário de <a href=\"https://www1.folha.uol.com.br/folha-topicos/saude/\">Saúde</a>, única pasta ainda sem definição para seu segundo mandato, o governador de <a href=\"https://www1.folha.uol.com.br/folha-topicos/sao-paulo/\">São Paulo</a>, <a hr",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-foi-desaconselhado-a-nomear-ex-secretario-de-doria-para-saude-por-historico-na-pandemia.shtml",
+          "published_at": "2026-12-11T06:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Juíza do DF manda Correio Braziliense desocupar edifício onde funciona sede do jornal",
+          "summary": "A juíza Ana Letícia Martins Santini, da 23ª Vara Cível de <a href=\"https://www1.folha.uol.com.br/folha-topicos/brasilia/\">Brasília</a>, determinou que o jornal Correio Braziliense desocupe sua sede em 60 dias e entregue a posse do prédio à Casaforte Construçõe",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/juiza-do-df-manda-correio-braziliense-desocupar-edificio-onde-funciona-sede-do-jornal.shtml",
+          "published_at": "2026-12-11T08:28:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Venezuela prevê aumento de 38% no orçamento com acordos de petróleo",
+          "summary": "O orçamento da <a href=\"https://www1.folha.uol.com.br/folha-topicos/venezuela/\">Venezuela</a> para 2027 aumentou 38% em relação ao do ano passado, impulsionado por uma enxurrada de investimentos no setor petrolífero acordados após a <a href=\"https://www1.folha",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/venezuela-preve-aumento-de-37-no-orcamento-com-acordos-de-petroleo.shtml",
+          "published_at": "2026-12-11T08:15:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
