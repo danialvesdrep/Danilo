@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-13",
+  "weekday": "domingo",
+  "draft": true,
+  "generated_at": "2026-12-12T09:03:56.913582-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "O 'perverso governo' de Netanyahu enfim acabou",
+          "summary": "E assim, <a href=\"https://www1.folha.uol.com.br/mundo/2026/04/com-orban-na-mira-hungria-bate-recorde-de-comparecimento-as-urnas.shtml\" rel=\"\" target=\"\">como fizeram os húngaros neste ano</a>, <a href=\"https://www1.folha.uol.com.br/mundo/2026/11/em-derrota-para",
+          "source": "Folha (Mundo)",
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/12/o-perverso-governo-de-netanyahu-enfim-acabou.shtml",
+          "published_at": "2026-12-12T06:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+          "summary": "A saída de <a href=\"https://www1.folha.uol.com.br/folha-topicos/binyamin-netanyahu/\">Binyamin Netanyahu</a> do cargo de primeiro-ministro de <a href=\"https://www1.folha.uol.com.br/folha-topicos/israel/\">Israel</a> e a <a href=\"https://www1.folha.uol.com.br/mun",
+          "source": "Folha (Mundo)",
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-o-governo-brasileiro-espera-de-israel-apos-queda-de-netanyahu.shtml",
+          "published_at": "2026-12-12T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Netflix dos EUA terá direitos de transmissão das Copas de 2030 e 2034",
+          "summary": "Plataforma de streaming vence disputa com oferta avaliada em cerca de US$ 4 bilhões",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-sportsmkt/netflix-dos-eua-tera-direitos-de-transmissao-das-copas-de-2030-e-2034/",
+          "published_at": "2026-12-12T08:38:12-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "José Sarney é internado em São Luís para tratar infecção",
+          "summary": "Filha do ex-presidente, Roseana Sarney diz que o pai está bem e foi ao hospital para “tomar antibiótico na veia”",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-saude/jose-sarney-e-internado-em-sao-luis-para-tratar-infeccao/",
+          "published_at": "2026-12-12T07:36:26-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
+          "summary": "Alckmin e Trabuco são os primeiros nomes anunciados; Gilberto Kassab e Domingos Neto também foram convidados a integrar a esplanada",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-5/",
+          "published_at": "2026-12-12T07:32:37-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula deve anunciar 10 ministros em live com Janones",
+          "summary": "Presidente realiza live ao lado de Janones; chefe do Executivo já anunciou Trabuco e Alckmin para seu próximo governo",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-governo/lula-deve-anunciar-10-ministros-em-live-com-janones/",
+          "published_at": "2026-12-12T06:52:31-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
