@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-14",
+  "weekday": "segunda-feira",
+  "draft": true,
+  "generated_at": "2026-12-13T06:52:00.836592-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Senador eleito pelo Novo aposta em lei que beneficiou filho de Arthur Lira para garantir diplomação",
+          "summary": "<a href=\"https://www1.folha.uol.com.br/poder/2026/10/vou-atras-de-voce-senador-bolsonarista-eleito-no-ma-diz-que-vai-se-vingar-de-dino.shtml\" rel=\"\" target=\"\">O senador eleito Lahesio Bonfim (Novo-MA)</a> aposta em precedentes <a href=\"https://www1.folha.uol.c",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-pelo-novo-aposta-em-lei-que-beneficiou-filho-de-arthur-lira-para-garantir-diplomacao.shtml",
+          "published_at": "2026-12-13T06:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Como dívida de 242% do PIB afeta a recuperação econômica da Venezuela",
+          "summary": "Como tem ocorrido com frequência na <a href=\"https://www1.folha.uol.com.br/folha-topicos/venezuela/\">Venezuela</a> desde a <a href=\"https://www1.folha.uol.com.br/mundo/2026/01/venezuela-acusa-eua-de-realizarem-ataques-militares-em-caracas-e-outras-partes-do-pa",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-divida-de-242-do-pib-afeta-a-recuperacao-economica-da-venezuela.shtml",
+          "published_at": "2026-12-13T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Saiba quem é o imigrante chinês espancado até a morte no metrô de NY",
+          "summary": "O Chef Liang Jie Cai, 42 anos, foi morto por 3 adolescentes; China cobra dos EUA investigação justa e punição severa aos responsáveis",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-china/saiba-quem-e-o-imigrante-chines-espancado-no-metro-de-ny/",
+          "published_at": "2026-12-13T06:00:22-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "China lidera patentes de drones pelo 5º ano seguido",
+          "summary": "Pequim registrou 76% do total global em 2025, valor 7 vezes dos EUA; interesse chinês já alcança o Brasil: fábrica de drones será instalada na Paraíba",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-china/china-lidera-patentes-de-drones-pelo-5o-ano-seguido/",
+          "published_at": "2026-12-13T06:00:10-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "China tem robôs que constroem 1.000 metros de rodovias por dia",
+          "summary": "Pavimentar 1 km em 1 dia já é feito em outros países há décadas; diferencial chinês é ter automatizado a operação, diz especialista",
+          "source": "Poder360",
+          "url": "https://www.poder360.com.br/poder-china/china-tem-robos-que-constroem-1-000-metros-de-rodovias-por-dia/",
+          "published_at": "2026-12-13T06:00:10-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Volkswagen Apollo chegou em 1990 como fruto da união entre Ford e Volkswagen, usava motor AP 1.8 e durou apenas três anos nas lojas",
+          "summary": "<p><img alt=\"O Volkswagen Apollo tinha carroceria de duas portas e porta-malas separado\" class=\"attachment-full size-full wp-post-image\" height=\"1620\" src=\"https://cdn.oantagonista.com/uploads/2026/12/o-volkswagen-apollo-tinha-carroceria-de-duas-portas-e-porta",
+          "source": "O Antagonista",
+          "url": "https://oantagonista.com.br/ladooa/entretenimento/volkswagen-apollo-chegou-em-1990-como-fruto-da-uniao-entre-ford-e-volkswagen-usava-motor-ap-1-8-e-durou-apenas-tres-anos-nas-lojas/",
+          "published_at": "2026-12-13T05:13:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
