@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-15",
+  "weekday": "terça-feira",
+  "draft": true,
+  "generated_at": "2026-12-14T07:21:59.731709-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Ciro Nogueira deve ficar pouco tempo como secretário em Teresina e planeja se basear em SP",
+          "summary": "Presidente do <a href=\"https://www1.folha.uol.com.br/folha-topicos/pp/\">PP</a>, o senador <a href=\"https://www1.folha.uol.com.br/folha-topicos/ciro-nogueira/\">Ciro Nogueira</a> (PI) disse a aliados que<a href=\"https://www1.folha.uol.com.br/colunas/painel/2026/",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ciro-nogueira-deve-ficar-pouco-tempo-como-secretario-em-teresina-e-planeja-se-basear-em-sp.shtml",
+          "published_at": "2026-12-14T06:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Críticas ao governo Lula dominam debate sobre ajuste fiscal nas redes",
+          "summary": "O governo <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> inicia a semana pressionado na economia.\n<a href=\"https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/crit",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/criticas-ao-governo-lula-dominam-debate-sobre-ajuste-fiscal-nas-redes.shtml",
+          "published_at": "2026-12-14T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Geely e Renault fortalecem parceria e confirmam novo caminho das marcas chinesas no Brasil",
+          "summary": "O Brasil está se tornando a referência global da <a href=\"https://c-level.folha.uol.com.br/negocios/2026/12/renault-e-geely-ampliam-parceria-de-vendas-no-brasil-na-argentina-e-na-coreia-do-sul.shtml\" rel=\"\" target=\"\">parceria entre a francesa Renault e a chine",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/eduardosodre/2026/12/geely-e-renault-fortalecem-parceria-e-confirmam-novo-caminho-das-marcas-chinesas-no-brasil.shtml",
+          "published_at": "2026-12-14T06:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "BCE deve encerrar ano turbulento com terceiro aumento de juros",
+          "summary": "O Banco Central Europeu (BCE) deve encerrar um ano turbulento com mais um aumento na taxa de <a href=\"https://www1.folha.uol.com.br/folha-topicos/juros/\">juros</a> na quinta-feira (17), buscando combater a <a href=\"https://www1.folha.uol.com.br/folha-topicos/i",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bce-deve-encerrar-ano-turbulento-com-terceiro-aumento-de-juros.shtml",
+          "published_at": "2026-12-14T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Negociações sobre IA entre EUA e China emperram antes de encontro de Trump e Xi",
+          "summary": "As negociações entre <a href=\"https://www1.folha.uol.com.br/folha-topicos/estados-unidos/\">Estados Unidos</a> e <a href=\"https://www1.folha.uol.com.br/folha-topicos/china/\">China</a> sobre <a href=\"https://www1.folha.uol.com.br/folha-topicos/inteligencia-artif",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/negociacoes-sobre-ia-entre-eua-e-china-emperram-antes-de-encontro-de-trump-e-xi.shtml",
+          "published_at": "2026-12-14T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Ainda é cedo para escrever o obituário político de Binyamin Netanyahu",
+          "summary": "<a href=\"https://www1.folha.uol.com.br/folha-topicos/binyamin-netanyahu/\">Binyamin Netanyahu</a> já passou por isso antes. Afastado do cargo de primeiro-ministro em 1999, após três anos no poder, ele voltou triunfante em 2009 e se tornou o premiê com o mandato",
+          "source": "Folha (Mundo)",
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ainda-e-cedo-para-escrever-o-obituario-politico-de-binyamin-netanyahu.shtml",
+          "published_at": "2026-12-14T06:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
