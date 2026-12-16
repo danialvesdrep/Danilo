@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-17",
+  "weekday": "quinta-feira",
+  "draft": true,
+  "generated_at": "2026-12-16T07:01:47.308083-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Douglas Ruas elogia Alckmin e Trabuco e quer se reunir com Lula",
+          "summary": "O governador eleito do Rio de Janeiro, <a href=\"https://www1.folha.uol.com.br/folha-topicos/douglas-ruas/\">Douglas Ruas</a>, 37, prepara seu início de mandato escolhendo suas batalhas.\n<a href=\"https://redir.folha.com.br/redir/online/poder/rss091/*https://www1",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-elogia-alckmin-e-trabuco-e-quer-se-reunir-com-lula.shtml",
+          "published_at": "2026-12-16T04:03:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "STF mantém decisão que removeu de site reportagem sobre cruzeiro clandestino na pandemia",
+          "summary": "A Segunda Turma do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal) manteve, por unanimidade, uma decisão da Justiça do Amazonas para retirar do ar uma reportagem sobre um cruzeiro clandestino durante a pandemia da ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-mantem-decisao-que-removeu-de-site-reportagem-sobre-cruzeiro-clandestino-na-pandemia.shtml",
+          "published_at": "2026-12-16T00:24:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Biblioteca Nacional licencia 10 milhões de documentos e livros para criação de IA brasileira",
+          "summary": "A Biblioteca Nacional licenciou seu acervo para a Abin (Agência Brasileira de Inteligência) para uso na criação de uma IA (<a href=\"https://www1.folha.uol.com.br/folha-topicos/inteligencia-artificial/\">inteligência artificial</a>) brasileira. O protocolo de in",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/biblioteca-nacional-licencia-10-milhoes-de-documentos-e-livros-para-criacao-de-ia-brasileira.shtml",
+          "published_at": "2026-12-16T07:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
+          "summary": "Elaborado ao longo de mais de uma década, um plano de <a href=\"https://www1.folha.uol.com.br/mercado/2026/08/china-lanca-ofensiva-global-para-cobrar-impostos-de-ultrarricos.shtml\" rel=\"\" target=\"\">reforma tributária da China</a> que integra os esforços para re",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/china-reformula-politica-economica-diante-da-crise-imobiliaria-e-do-consumo-fraco.shtml",
+          "published_at": "2026-12-16T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Governo vai leiloar ferrovia por R$ 1 após estudo apontar saldo negativo de R$ 708 mi em operação",
+          "summary": "O governo Luiz Inácio Lula da Silva (PT) vai realizar nesta quinta-feira (17) o primeiro leilão federal de uma <a href=\"https://c-level.folha.uol.com.br/infraestrutura/2026/11/brasil-pode-poupar-r-40-bi-por-ano-ao-ampliar-uso-de-ferrovias-diz-associacao.shtml\"",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/governo-vai-leiloar-ferrovia-por-r-1-apos-estudo-apontar-saldo-negativo-de-r-708-mi-em-operacao.shtml",
+          "published_at": "2026-12-16T04:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Nova escala 5x2 leva franquias a rever custos e modelos de operação",
+          "summary": "Ter um negócio próprio sem precisar começar do zero foi o que levou André Frossard, 40, e a mulher, Vivian Frossard, 42, a investir em uma franquia do Burguesinha Brechó Chic, inaugurada em março de 2025 na Aclimação, em São Paulo. Agora, os dois enfrentam um ",
+          "source": "Folha (Mercado)",
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/nova-escala-5x2-leva-franquias-a-rever-custos-e-modelos-de-operacao.shtml",
+          "published_at": "2026-12-16T04:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
