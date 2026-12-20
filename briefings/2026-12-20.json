@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-20",
+  "weekday": "domingo",
+  "draft": true,
+  "generated_at": "2026-12-19T22:43:43.216494-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Ex-governador do DF queria como suplente empresário preso por fraude no BRB",
+          "summary": "Antes de desistir de concorrer ao Senado, o ex-governador do <a href=\"https://www1.folha.uol.com.br/folha-topicos/distrito-federal/\">Distrito Federal</a> <a href=\"https://www1.folha.uol.com.br/folha-topicos/ibaneis-rocha/\">Ibaneis Rocha</a> (<a href=\"https://w",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml",
+          "published_at": "2026-12-19T21:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Desempenho nas eleições e escândalo do INSS fazem PDT perder espaço no governo",
+          "summary": "Interlocutores do presidente <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> (<a href=\"https://www1.folha.uol.com.br/folha-topicos/pt/\">PT</a>) afirmam que o <a href=\"https://www1.folha.uol.com.br/folha-topicos/pdt/\">PDT</a> deve, de fato,",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/desempenho-nas-eleicoes-e-escandalo-do-inss-fazem-pdt-perder-espaco-no-governo.shtml",
+          "published_at": "2026-12-19T18:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Moraes reduz penas de Fátima de Tubarão e mais de 40 condenados pelo 8 de Janeiro no STF",
+          "summary": "O ministro <a href=\"https://www1.folha.uol.com.br/folha-topicos/alexandre-de-moraes/\">Alexandre de Moraes</a>, do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal), revisou mais 40 penas, referentes às mudanças da <a",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
+          "published_at": "2026-12-19T15:53:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Sleeping Giants aciona governo Lula contra anúncios do ChatGPT",
+          "summary": "O Sleeping Giants Brasil acionou na quinta (17) a Senacon (Secretaria Nacional do Consumidor) contra a <a href=\"https://www1.folha.uol.com.br/folha-topicos/openai/\">OpenAI</a>, dona do <a href=\"https://www1.folha.uol.com.br/folha-topicos/chatgpt/\">ChatGPT</a>.",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sleeping-giants-aciona-governo-lula-contra-anuncios-do-chatgpt.shtml",
+          "published_at": "2026-12-19T15:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula acena para fora da esquerda com Trabuco e Alckmin, mas deve ter mais petistas em novo governo",
+          "summary": "Depois de acenar para fora da esquerda ao confirmar <a href=\"https://www1.folha.uol.com.br/folha-topicos/luiz-carlos-trabuco/\">Luiz Carlos Trabuco</a> como ministro da Fazenda e <a href=\"https://www1.folha.uol.com.br/folha-topicos/geraldo-alckmin/\">Geraldo Alc",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-acena-para-fora-da-esquerda-com-trabuco-e-alckmin-mas-deve-ter-mais-petistas-em-novo-governo.shtml",
+          "published_at": "2026-12-19T12:03:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Três Poderes: Alckmin é o vencedor da semana e Ricardo Nunes, o perdedor",
+          "summary": "<strong>Vencedor da semana:</strong> o vice-presidente <a href=\"https://www1.folha.uol.com.br/folha-topicos/geraldo-alckmin/\">Geraldo Alckmin</a> (<a href=\"https://www1.folha.uol.com.br/folha-topicos/psb/\">PSB</a>), que comandará o recém-criado Ministério da S",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tres-poderes-alckmin-e-o-vencedor-da-semana-e-ricado-nunes-o-perdedor.shtml",
+          "published_at": "2026-12-19T12:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
