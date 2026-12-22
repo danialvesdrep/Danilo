@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "weekday": "quarta-feira",
+  "draft": true,
+  "generated_at": "2026-12-22T00:38:25.097481-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Celso Amorim diz que troca no MRE é 'renovação normal', muda estilo e ênfase, mas não deve alterar política externa",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/p12gndKnmInovevQiF0jmaVruIE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/3/zrWBttSG6yP9jg5dYTyQ/55709845032-c63f8747ef-k.jpg\" /><br />     Lula anuncia Audo Faleiro no Itamaraty e mantém",
+          "source": "G1 Política",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/22/celso-amorim-diz-que-troca-no-mre-e-renovacao-normal-muda-estilo-e-enfase-mas-nao-deve-alterar-politica-externa.ghtml",
+          "published_at": "2026-12-22T00:00:01-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
