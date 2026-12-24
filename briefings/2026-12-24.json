@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "weekday": "quinta-feira",
   "draft": true,
-  "generated_at": "2026-12-23T00:00:33.607617-03:00",
+  "generated_at": "2026-12-23T23:59:00.876116-03:00",
   "headline_overall": "",
   "summary_top3": [],
   "sections": [
@@ -22,7 +22,56 @@
       "id": "brasil",
       "title": "Política e Economia do Brasil",
       "analysis": "",
-      "items": []
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Indultos mudaram de perfil ao longo dos anos e beneficiaram policiais e ex-senador sob Bolsonaro",
+          "summary": "O perfil dos decretos de indulto presidencial mudou ao longo das décadas. Com <a href=\"https://www1.folha.uol.com.br/folha-topicos/jair-bolsonaro/\">Jair Bolsonaro</a> (<a href=\"https://www1.folha.uol.com.br/folha-topicos/pl/\">PL</a>), houve alteração nos padrõ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/indultos-mudaram-de-perfil-ao-longo-dos-anos-e-beneficiaram-policiais-e-ex-senador-sob-bolsonaro.shtml",
+          "published_at": "2026-12-23T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Datafolha: maioria crê que Lula cumprirá parte das promessas de campanha",
+          "summary": "Nova pesquisa do <a href=\"https://www1.folha.uol.com.br/folha-topicos/datafolha/\">Datafolha</a> mostra que 25% do eleitorado não acredita que o presidente <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> irá cumprir suas promessas de campan",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml",
+          "published_at": "2026-12-23T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Datafolha: Expectativa negativa para o governo Lula 4 é recorde",
+          "summary": "Desde que foi <a href=\"https://www1.folha.uol.com.br/poder/2026/10/lula-vira-bate-flavio-bolsonaro-e-se-reelege-para-inedito-4o-mandato-projeta-datafolha.shtml\" rel=\"\" target=\"\">reeleito para um inédito quarto mandato</a>, o presidente <a href=\"https://www1.fo",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml",
+          "published_at": "2026-12-23T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Datafolha: 89% querem prioridade máxima ou alta no social, e 75% na economia",
+          "summary": "O brasileiro não vê com antagonismo priorizar áreas sociais ou a <a href=\"https://www1.folha.uol.com.br/folha-topicos/economia/\">economia</a>, segundo nova pesquisa do <a href=\"https://www1.folha.uol.com.br/folha-topicos/datafolha/\">Datafolha</a>. O instituto ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-89-querem-prioridade-maxima-ou-alta-no-social-e-75-na-economia.shtml",
+          "published_at": "2026-12-23T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "MST se reúne com Lula e pede saída de ministra do Desenvolvimento Agrário",
+          "summary": "Em reunião com <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> na terça-feira (22), a cúpula do <a href=\"https://www1.folha.uol.com.br/folha-topicos/mst/\">MST</a> (Movimento dos Trabalhadores Rurais Sem Terra) deixou claro que não gostaria",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
+          "published_at": "2026-12-23T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Jorge Viana deve assumir Meio Ambiente de Lula 4 após reação de artistas pró-Marina",
+          "summary": "O ex-governador do Acre Jorge Viana deve assumir o <a href=\"https://www1.folha.uol.com.br/folha-topicos/ministerio-do-meio-ambiente/\" rel=\"\" target=\"\">Ministério do Meio Ambiente</a>, segundo aliados do presidente <a href=\"https://www1.folha.uol.com.br/folha-t",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jorge-viana-deve-assumir-meio-ambiente-de-lula-4-apos-reacao-de-artistas-pro-marina.shtml",
+          "published_at": "2026-12-23T21:38:00-03:00"
+        }
+      ]
     },
     {
       "id": "america-latina",
