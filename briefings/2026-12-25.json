@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-25",
+  "weekday": "sexta-feira",
+  "draft": true,
+  "generated_at": "2026-12-24T23:51:52.606318-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027",
+          "summary": "Reeleito em outubro deste ano, <a href=\"https://www1.folha.uol.com.br/folha-topicos/tarcisio-de-freitas/\">Tarcísio de Freitas</a> (<a href=\"https://www1.folha.uol.com.br/folha-topicos/republicanos/\">Republicanos</a>) propôs aos deputados estaduais um aumento d",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml",
+          "published_at": "2026-12-24T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula ganhou Alcorão, amostras da Lua, obra de Augusto Cury e mais de 70 camisas de futebol",
+          "summary": "Ao longo dos quatro anos do atual mandato, o presidente <a href=\"https://www1.folha.uol.com.br/folha-topicos/lula/\">Lula</a> (PT) ganhou cerca de 6.000 presentes vindos de autoridades e pessoas comuns, segundo os registros do Palácio do Planalto. Os itens vão ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-ganhou-alcorao-amostras-da-lua-obra-de-augusto-cury-e-mais-de-70-camisas-de-futebol.shtml",
+          "published_at": "2026-12-24T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "A inoportuna presença de Waters",
+          "summary": "Uma festa de arromba. É o que pretendem os<a href=\"https://www1.folha.uol.com.br/colunas/painel/2026/12/organizadores-da-posse-de-lula-queriam-patrocinio-de-r-5-milhoes-de-itaipu.shtml\" rel=\"\" target=\"\"> organizadores da posse de Luiz Inácio da Silva </a>(<a h",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml",
+          "published_at": "2026-12-24T17:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "PGR não quer Mendonça à frente do caso Master e faz apelo a Fachin",
+          "summary": "A PGR (Procuradoria-Geral da República) pediu nesta quinta-feira (24) que o presidente do STF (Supremo Tribunal Federal), <a href=\"https://www1.folha.uol.com.br/folha-topicos/edson-fachin/\">Edson Fachin</a>, assuma de forma definitiva a relatoria do caso do Ba",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-pede-que-fachin-assuma-caso-master-ou-que-novo-sorteio-seja-feito.shtml",
+          "published_at": "2026-12-24T14:55:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Moraes reduz pena de condenado que fez live da sua cadeira no STF nos ataques de 8 de Janeiro",
+          "summary": "Relator da trama golpista, o ministro do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal) <a href=\"https://www1.folha.uol.com.br/folha-topicos/alexandre-de-moraes/\">Alexandre de Moraes</a> reduziu nesta quinta-feira",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-nos-ataqus-de-8-de-janeiro.shtml",
+          "published_at": "2026-12-24T14:01:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Um ano de promessas vazias do STF",
+          "summary": "Este ano de 2026 foi marcado pelo aprofundamento do abismo entre nosso sistema de Justiça e os compromissos de ética e transparência supostamente assumidos pelas autoridades que o representam.\n<a href=\"https://redir.folha.com.br/redir/online/poder/rss091/*http",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/transparencia-publica/2026/12/um-ano-de-promessas-vazias-do-stf.shtml",
+          "published_at": "2026-12-24T12:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
