@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-26",
+  "weekday": "sábado",
+  "draft": true,
+  "generated_at": "2026-12-25T23:49:37.710288-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Datafolha: Avaliação negativa do STF recua para 40% após recorde histórico",
+          "summary": "A avaliação negativa dos ministros do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\" rel=\"\" target=\"\">STF</a> (Supremo Tribunal Federal) recuou nos últimos três meses, mas se manteve num patamar elevado, mostra nova pesquisa <a href=\"https://www1.f",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-stf-recua-para-40-apos-recorde-historico.shtml",
+          "published_at": "2026-12-25T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Jornalista morre após ser baleado dentro de carro no interior de SP",
+          "summary": "O jornalista Fábio Aparecido dos Santos, 47, morreu na noite desta quinta-feira (24), um dia após ser atingido por um disparo de arma de fogo quando circulava de carro em Itu, no interior de São Paulo.\n<a href=\"https://redir.folha.com.br/redir/online/poder/rss",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jornalista-morre-apos-ser-baleado-dentro-de-carro-no-interior-de-sp.shtml",
+          "published_at": "2026-12-25T20:14:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Marinho priorizará mudança em regras para indicação no STF caso eleito para chefiar o Senado",
+          "summary": "Aliados do senador <a href=\"https://www1.folha.uol.com.br/folha-topicos/rogerio-marinho/\">Rogério Marinho</a> (<a href=\"https://www1.folha.uol.com.br/folha-topicos/pl/\">PL</a>-RN) têm dito que ele vai priorizar a mudança nas regras para indicação de ministros ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marinho-priorizara-mudanca-em-regras-para-indicacao-no-stf-caso-eleito-para-chefiar-o-senado.shtml",
+          "published_at": "2026-12-25T15:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
+          "summary": "A <a href=\"https://www1.folha.uol.com.br/folha-topicos/pgr/\">PGR</a> (Procuradoria-Geral da República) sugeriu ao presidente do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal), <a href=\"https://www1.folha.uol.com.b",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-sugere-que-fachin-exclua-mendonca-moraes-kassio-e-toffoli-de-novo-sorteio-do-caso-master.shtml",
+          "published_at": "2026-12-25T13:27:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Fundação Casa chega a 149 acordos com prefeituras para apoio a jovens",
+          "summary": "A <a href=\"https://www1.folha.uol.com.br/cotidiano/2026/12/governo-de-sao-paulo-treinara-equipes-de-saude-para-identificar-violencia-online-contra-jovens.shtml\" rel=\"\" target=\"\">Fundação Casa, do governo de São Paulo,</a> encerrou o ano de 2026 com acordos com",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-casa-chega-a-149-acordos-com-prefeituras-para-apoio-a-jovens.shtml",
+          "published_at": "2026-12-25T12:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Datafolha: Avaliação negativa do Congresso sobe de 26% para 32%",
+          "summary": "O <a href=\"https://www1.folha.uol.com.br/folha-topicos/congresso-nacional/\">Congresso Nacional</a> se aproxima do fim da atual legislatura com uma avaliação vista como negativa por 32%, positiva por 20% e regular por 43% dos brasileiros, segundo pesquisa <a hr",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml",
+          "published_at": "2026-12-25T12:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
