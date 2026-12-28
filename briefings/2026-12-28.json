@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-28",
+  "weekday": "segunda-feira",
+  "draft": true,
+  "generated_at": "2026-12-27T23:43:23.043351-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Pessôa chamou Lula de populista e foi acusado por petistas de ser bolsonarista envergonhado",
+          "summary": "Futuro <a href=\"https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/olhando-para-tras-e-despedida.shtml\" rel=\"\" target=\"\">secretário de Política Econômica do Ministério da Fazenda, Samuel Pessôa</a> esteve envolvido em um bate-boca com petistas nas pági",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-chamou-lula-de-populista-e-foi-acusado-por-petistas-de-ser-bolsonarista-envergonhado.shtml",
+          "published_at": "2026-12-27T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Fachin chega ao fim de 2026 mais isolado, e crise do Master consolida divisão do STF",
+          "summary": "O presidente do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a> (Supremo Tribunal Federal), <a href=\"https://www1.folha.uol.com.br/folha-topicos/edson-fachin/\">Edson Fachin</a>, encerra 2026 sem conseguir consolidar a unidade institucional q",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-chega-ao-fim-de-2026-mais-isolado-e-crise-do-master-consolida-divisao-do-stf.shtml",
+          "published_at": "2026-12-27T23:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Tarcísio poderá acomodar aliado em Brasília com saída de bolsonarista de escritório do governo",
+          "summary": "O governador de <a href=\"https://www1.folha.uol.com.br/folha-topicos/sao-paulo/\">São Paulo</a>, <a href=\"https://www1.folha.uol.com.br/folha-topicos/tarcisio-de-freitas/\">Tarcísio de Freitas</a> (Republicanos), terá mais um cargo para acomodar aliado em 2027. ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-podera-acomodar-aliado-em-brasilia-com-saida-de-bolsonarista-de-escritorio-do-governo.shtml",
+          "published_at": "2026-12-27T18:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Relatos Selvagens: polarização eleitoral e cinismo cívico",
+          "summary": "Às patologias agudas da democracia brasileira -a degradação institucional dos três Poderes e o colapso reputacional do <a href=\"https://www1.folha.uol.com.br/folha-topicos/stf/\">STF</a>- soma-se uma crônica: o grande conluio rentista em torno dos despojos do p",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcus-melo/2026/12/relatos-selvagens-polarizacao-eleitoral-e-cinismo-civico.shtml",
+          "published_at": "2026-12-27T16:30:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Mais poder para quem preside a Câmara",
+          "summary": "No apagar das luzes do ano legislativo, a mesa diretora da <a href=\"https://www1.folha.uol.com.br/folha-topicos/camara-dos-deputados/\" rel=\"\" target=\"\">Câmara dos Deputados</a> ganhou um presente de Natal antecipado. Na última segunda-feira (21), o plenário ap",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
+          "published_at": "2026-12-27T15:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Ala anti-Lula no PSD diz apoiar ida de Kassab para o governo",
+          "summary": "A ida do presidente nacional do <a href=\"https://www1.folha.uol.com.br/folha-topicos/psd/\">PSD</a>, <a href=\"https://www1.folha.uol.com.br/folha-topicos/gilberto-kassab/\">Gilberto Kassab</a>, para o Ministério das Cidades não deve enfrentar resistência da ala ",
+          "source": "Folha (Poder)",
+          "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ala-anti-lula-no-psd-diz-apoiar-ida-de-kassab-para-o-governo.shtml",
+          "published_at": "2026-12-27T14:50:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
