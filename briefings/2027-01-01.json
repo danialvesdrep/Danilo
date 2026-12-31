@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-01",
+  "weekday": "sexta-feira",
+  "draft": true,
+  "generated_at": "2026-12-31T00:17:39.217899-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Trump avalia retomar ataques de grande escala contra Irã",
+          "summary": "O presidente dos <a href=\"https://www1.folha.uol.com.br/folha-topicos/estados-unidos/\">Estados Unidos</a>, <a href=\"https://www1.folha.uol.com.br/folha-topicos/donald-trump/\">Donald Trump</a>, está ponderando retomar grandes ataques militares contra o <a href=",
+          "source": "Folha (Mundo)",
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
+          "published_at": "2026-12-31T00:10:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/wzhUpv_3D2f9m3uoUQq2dx6fSMI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/o/y/29JELRQFA3z5v34XwFJw/foto-paulo-h-carvalho-1920x1280.jpg\" /><br />     Lula anuncia 21 nomes de novos ministros",
+          "source": "G1 Política",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml",
+          "published_at": "2026-12-31T00:00:00-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "'Ninguém quer uma guerra': cubano relata noite de bombardeio dos EUA e diz ter esperança de mudança",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/_f1UFQbmgbRk-NquIVvYnDNsH9o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/b/5hH0zBT7AnRNviw2nr1Q/captura-de-tela-2026-12-30-221901.png\" /><br />     Cubano registrou ataques dos EUA\nO pro",
+          "source": "G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/ninguem-quer-uma-guerra-cubano-relata-noite-de-bombardeio-dos-eua-e-diz-ter-esperanca-de-mudanca.ghtml",
+          "published_at": "2026-12-31T00:00:02-03:00"
+        },
+        {
+          "urgency": "medium",
+          "headline": "Quando será o sorteio da Mega da Virada 2026?",
+          "summary": "<img src=\"https://s2-g1.glbimg.com/9TASzDNyf8vIACWMHDyKigswW9c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/r/o6pOz0SqmnGE1WW35r3g/loterica-heberle-1-.png\" /><br />     Lotérica foi premiada na Mega da Virada de 2023\nArqu",
+          "source": "G1 Economia",
+          "url": "https://g1.globo.com/loterias/noticia/2026/12/31/quando-sera-o-sorteio-da-mega-da-virada-2026.ghtml",
+          "published_at": "2026-12-31T00:00:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
