@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-02",
+  "weekday": "sábado",
+  "draft": true,
+  "generated_at": "2027-01-01T00:26:38.401998-03:00",
+  "headline_overall": "",
+  "summary_top3": [],
+  "sections": [
+    {
+      "id": "noroeste-sp",
+      "title": "Cidades do Noroeste do Estado de SP",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "estado-sp",
+      "title": "Estado de São Paulo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "brasil",
+      "title": "Política e Economia do Brasil",
+      "analysis": "",
+      "items": [
+        {
+          "urgency": "medium",
+          "headline": "Produtor aluga a terra por 12 sacas de soja por hectare, o preço dispara e ele descobre que o contrato em grãos pode dar problema",
+          "summary": "<p><img alt=\"Terra arrendada para soja precisa de preço em reais\" class=\"attachment-full size-full wp-post-image\" height=\"1620\" src=\"https://cdn.oantagonista.com/uploads/2026/12/oa-j1k02_0.jpg\" style=\"float: right; margin: 0 0 10px 10px;\" width=\"2880\" />Arrend",
+          "source": "O Antagonista",
+          "url": "https://oantagonista.com.br/ladooa/entretenimento/produtor-aluga-a-terra-por-12-sacas-de-soja-por-hectare-o-preco-dispara-e-ele-descobre-que-o-contrato-em-graos-pode-dar-problema/",
+          "published_at": "2027-01-01T00:23:00-03:00"
+        }
+      ]
+    },
+    {
+      "id": "america-latina",
+      "title": "América Latina",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "mundo",
+      "title": "Mundo",
+      "analysis": "",
+      "items": []
+    },
+    {
+      "id": "agenda",
+      "title": "Agenda · Câmara, Senado e ALESP",
+      "analysis": "",
+      "items": []
+    }
+  ]
+}
